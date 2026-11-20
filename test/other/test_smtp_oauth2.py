@@ -2,6 +2,8 @@
 import smtplib
 import base64
 
+import utils.transport
+import utils.session
 # Information connection
 smtp_server = "smtp.office365.com"
 smtp_port = 587
